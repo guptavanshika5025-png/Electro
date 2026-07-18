@@ -260,6 +260,7 @@ def api_admin_update_product(pid):
     return jsonify(dict(row))
 
 
-if __name__ == "__main__":
-    ensure_db()
-    app.run(debug=True, port=5000)
+ensure_db()
+
+   if __name__ == "__main__":
+       app.run(debug=True, port=5000)
